@@ -1,0 +1,43 @@
+.app-shell {
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.page-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(140, 180, 255, 0.16), transparent 32%),
+    radial-gradient(circle at right center, rgba(240, 180, 106, 0.14), transparent 38%),
+    linear-gradient(180deg, rgba(7, 11, 22, 0.92) 0%, rgba(11, 20, 39, 0.98) 55%, rgba(6, 10, 20, 1) 100%);
+  color: var(--text-primary);
+}
+
+.theme-light .page-shell {
+  background:
+    radial-gradient(circle at top left, rgba(58, 82, 140, 0.12), transparent 34%),
+    radial-gradient(circle at right center, rgba(228, 138, 74, 0.1), transparent 38%),
+    linear-gradient(180deg, rgba(245, 247, 252, 1) 0%, rgba(232, 237, 247, 1) 65%, rgba(224, 231, 245, 1) 100%);
+}
+
+.main-content {
+  padding-bottom: 3.5rem;
+}
+
+.section-gap {
+  margin-bottom: 2.5rem;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+}
+
+.footer {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border-subtle);
+  background: rgba(7, 11, 22, 0.72);
+}
+
+.theme-light .footer {
+  background: rgba(245, 247, 252, 0.9);
+}
