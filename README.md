@@ -1,16 +1,56 @@
-# React + Vite
+# Lab-5 Portfolio (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the Lab-5 React version of the portfolio project built with Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Modular React components (navbar, cards, buttons, forms)
+- Dark/light mode with persisted theme
+- Dynamic text updates and show/hide sections
+- Project add form and per-card delete
+- Controlled contact form with validation
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React + Vite
+- React Router
+- Bootstrap 5
+- Custom CSS (theme + components)
 
-## Expanding the ESLint configuration
+## Folder Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+	components/
+		buttons/
+		cards/
+		forms/
+	data/
+	layouts/
+	pages/
+	styles/
+	App.jsx
+	main.jsx
+```
+
+## Prerequisites
+
+- Node.js 18+ recommended
+- npm 9+
+
+## Getting Started
+
+Important: `node_modules` is not committed to GitHub. Run `npm install` first.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the local URL shown in the terminal (usually http://localhost:5173/).
+
+## Scripts
+
+- `npm run dev` - Start the development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview the production build locally
